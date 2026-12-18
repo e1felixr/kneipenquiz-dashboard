@@ -11,13 +11,14 @@
     "Jul 26",
     "Sep 26",
     "Okt 26",
-    "Nov 26"
+    "Nov 26",
+    "Dez 26"
   ],
   "categories": [
     {
       "Kategorie": "Aktuelles",
-      "Punkte_gesamt": 39,
-      "Mittelwert": 3.25,
+      "Punkte_gesamt": 42,
+      "Mittelwert": 3.230769230769231,
       "Apr 25": 2,
       "Mai 25": 4,
       "Jul 25": 4,
@@ -30,12 +31,13 @@
       "Sep 26": 2,
       "Okt 26": 3,
       "Nov 26": 3,
+      "Dez 26": 3,
       "Platz": 1
     },
     {
       "Kategorie": "Essen/Trinken",
-      "Punkte_gesamt": 29,
-      "Mittelwert": 2.4166666666666665,
+      "Punkte_gesamt": 33,
+      "Mittelwert": 2.5384615384615383,
       "Apr 25": 2,
       "Mai 25": 3,
       "Jul 25": 4,
@@ -48,12 +50,13 @@
       "Sep 26": 1,
       "Okt 26": 2,
       "Nov 26": 1,
-      "Platz": 7
+      "Dez 26": 4,
+      "Platz": 9
     },
     {
       "Kategorie": "Film/Fernsehen",
-      "Punkte_gesamt": 34,
-      "Mittelwert": 2.8333333333333335,
+      "Punkte_gesamt": 38,
+      "Mittelwert": 2.923076923076923,
       "Apr 25": 4,
       "Mai 25": 3,
       "Jul 25": 2,
@@ -66,12 +69,13 @@
       "Sep 26": 2,
       "Okt 26": 3,
       "Nov 26": 4,
-      "Platz": 4
+      "Dez 26": 4,
+      "Platz": 5
     },
     {
       "Kategorie": "Geographie",
-      "Punkte_gesamt": 36,
-      "Mittelwert": 3.0,
+      "Punkte_gesamt": 41,
+      "Mittelwert": 3.1538461538461537,
       "Apr 25": 2,
       "Mai 25": 3,
       "Jul 25": 2,
@@ -84,11 +88,12 @@
       "Sep 26": 3,
       "Okt 26": 5,
       "Nov 26": 4,
-      "Platz": 3
+      "Dez 26": 5,
+      "Platz": 2
     },
     {
       "Kategorie": "Geschichte",
-      "Punkte_gesamt": 36,
+      "Punkte_gesamt": 39,
       "Mittelwert": 3.0,
       "Apr 25": 4,
       "Mai 25": 3,
@@ -102,12 +107,13 @@
       "Sep 26": 4,
       "Okt 26": 2,
       "Nov 26": 3,
-      "Platz": 3
+      "Dez 26": 3,
+      "Platz": 4
     },
     {
       "Kategorie": "Kunst/Literatur",
-      "Punkte_gesamt": 32,
-      "Mittelwert": 2.6666666666666665,
+      "Punkte_gesamt": 34,
+      "Mittelwert": 2.6153846153846154,
       "Apr 25": 2,
       "Mai 25": 3,
       "Jul 25": 2,
@@ -120,12 +126,13 @@
       "Sep 26": 3,
       "Okt 26": 4,
       "Nov 26": 2,
-      "Platz": 5
+      "Dez 26": 2,
+      "Platz": 8
     },
     {
       "Kategorie": "Musik",
-      "Punkte_gesamt": 36,
-      "Mittelwert": 3.0,
+      "Punkte_gesamt": 38,
+      "Mittelwert": 2.923076923076923,
       "Apr 25": 2,
       "Mai 25": 4,
       "Jul 25": 1,
@@ -138,12 +145,13 @@
       "Sep 26": 3,
       "Okt 26": 3,
       "Nov 26": 2,
-      "Platz": 3
+      "Dez 26": 2,
+      "Platz": 5
     },
     {
       "Kategorie": "Rel./Mythol.",
-      "Punkte_gesamt": 34,
-      "Mittelwert": 2.8333333333333335,
+      "Punkte_gesamt": 38,
+      "Mittelwert": 2.923076923076923,
       "Apr 25": 4,
       "Mai 25": 3,
       "Jul 25": 2,
@@ -156,12 +164,13 @@
       "Sep 26": 4,
       "Okt 26": 2,
       "Nov 26": 4,
-      "Platz": 4
+      "Dez 26": 4,
+      "Platz": 5
     },
     {
       "Kategorie": "Sonderrunde",
-      "Punkte_gesamt": 31,
-      "Mittelwert": 2.5833333333333335,
+      "Punkte_gesamt": 36,
+      "Mittelwert": 2.769230769230769,
       "Apr 25": 0,
       "Mai 25": 5,
       "Jul 25": 0,
@@ -174,12 +183,13 @@
       "Sep 26": 3,
       "Okt 26": 3,
       "Nov 26": 3,
-      "Platz": 6
+      "Dez 26": 5,
+      "Platz": 7
     },
     {
       "Kategorie": "Sport",
-      "Punkte_gesamt": 37,
-      "Mittelwert": 3.0833333333333335,
+      "Punkte_gesamt": 40,
+      "Mittelwert": 3.076923076923077,
       "Apr 25": 1,
       "Mai 25": 3,
       "Jul 25": 2,
@@ -192,12 +202,13 @@
       "Sep 26": 4,
       "Okt 26": 2,
       "Nov 26": 5,
-      "Platz": 2
+      "Dez 26": 3,
+      "Platz": 3
     },
     {
       "Kategorie": "Verschiedenes",
-      "Punkte_gesamt": 34,
-      "Mittelwert": 2.8333333333333335,
+      "Punkte_gesamt": 37,
+      "Mittelwert": 2.8461538461538463,
       "Apr 25": 2,
       "Mai 25": 2,
       "Jul 25": 4,
@@ -210,12 +221,13 @@
       "Sep 26": 4,
       "Okt 26": 2,
       "Nov 26": 2,
-      "Platz": 4
+      "Dez 26": 3,
+      "Platz": 6
     },
     {
       "Kategorie": "Wissensch./Natur",
-      "Punkte_gesamt": 28,
-      "Mittelwert": 2.3333333333333335,
+      "Punkte_gesamt": 29,
+      "Mittelwert": 2.230769230769231,
       "Apr 25": 3,
       "Mai 25": 1,
       "Jul 25": 3,
@@ -228,7 +240,8 @@
       "Sep 26": 2,
       "Okt 26": 3,
       "Nov 26": 2,
-      "Platz": 8
+      "Dez 26": 1,
+      "Platz": 10
     }
   ],
   "quiz_nights": [
@@ -590,6 +603,36 @@
         "Film/Fernsehen": 4,
         "Geographie": 4,
         "Kunst/Literatur": 2
+      }
+    },
+    {
+      "Datum": "2026-12-17",
+      "Monat": "Dez 26",
+      "Joker1": "Aktuelles",
+      "Joker2": "Sonderrunde",
+      "Sonderrunde_Thema": "Sissi",
+      "Teil1": 7,
+      "Teil2": 9,
+      "Teil3": 12,
+      "Teil4": 11,
+      "Bonus": 8,
+      "Gesamt": 47,
+      "Pct_richtig": 0.65,
+      "Platzierung": 7,
+      "Von": 12,
+      "cat_scores": {
+        "Kunst/Literatur": 2,
+        "Wissensch./Natur": 1,
+        "Film/Fernsehen": 4,
+        "Essen/Trinken": 4,
+        "Aktuelles": 3,
+        "Musik": 2,
+        "Sonderrunde": 5,
+        "Verschiedenes": 3,
+        "Rel./Mythol.": 4,
+        "Geschichte": 3,
+        "Geographie": 5,
+        "Sport": 3
       }
     }
   ]

@@ -950,5 +950,76 @@
         "punkte": 24
       }
     ]
+  },
+  {
+    "datei": "20261217_223302.jpg",
+    "abend": "2026-12-17",
+    "sicherheit": "sicher",
+    "stand": "endstand",
+    "begruendung": "Digitales Board, ENDSTAND (Joker-Spalte bei allen Teams gefuellt, R1-4 + Joker = Gesamt in jeder Zeile; angezeigter Durchschnitt 38,47 = Summe 577/15, die Tafel teilt durch 15 Zeilen inkl. 3 Leerzeilen; Mittel der 12 Teams 48,08). Eigenes Team: R1-4 = 7,9,12,11, Joker 8, Gesamt 47, Platz 7 -- deckt sich mit data.json. Ausgelesen am 18.12.2026.",
+    "datum_im_bild": null,
+    "dublette_von": null,
+    "teams": [
+      {
+        "platz": 1,
+        "name": "T20",
+        "punkte": 60
+      },
+      {
+        "platz": 2,
+        "name": "T18",
+        "punkte": 59
+      },
+      {
+        "platz": 3,
+        "name": "T01",
+        "punkte": 57
+      },
+      {
+        "platz": 3,
+        "name": "T08",
+        "punkte": 57
+      },
+      {
+        "platz": 5,
+        "name": "T49",
+        "punkte": 52
+      },
+      {
+        "platz": 6,
+        "name": "T03",
+        "punkte": 50
+      },
+      {
+        "platz": 7,
+        "name": "T04",
+        "punkte": 47
+      },
+      {
+        "platz": 7,
+        "name": "Die Neigschmecktn",
+        "punkte": 47
+      },
+      {
+        "platz": 9,
+        "name": "T30",
+        "punkte": 41
+      },
+      {
+        "platz": 10,
+        "name": "T07",
+        "punkte": 39
+      },
+      {
+        "platz": 11,
+        "name": "T16",
+        "punkte": 37
+      },
+      {
+        "platz": 12,
+        "name": "T06",
+        "punkte": 31
+      }
+    ]
   }
 ]
